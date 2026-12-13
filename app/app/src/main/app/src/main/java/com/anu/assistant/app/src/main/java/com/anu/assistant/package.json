@@ -1,0 +1,16 @@
+{
+  "name": "anu-voice-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ANU AI Assistant Voice Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express-rate-limit": "^7.5.0"
+  }
+}
